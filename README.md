@@ -3,7 +3,6 @@
 # E-Commerce Sales Analysis –
 
 **Author:** Sayali Sawant
-
 **Organization:** WeIntern Pvt Ltd  
 **Environment:** Python, pandas, NumPy, Matplotlib, Seaborn, Google Colab / Jupyter Notebook
 
